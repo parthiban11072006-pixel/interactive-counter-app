@@ -1,38 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Task Manager</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Counter</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<button id="btn1">Click Me</button>
-<button id="btn2">Reset</button>
-<p id="text">Vanakkam!</p>
-<p id="counter">Click count: 0</p> 
-  <button id="btn">click me</button>
-  <p id="text">vanakkam</p>
-  <button id="btn2">Reset</button>
-</body>
-<div class="container">
-  <h1>Task Manager</h1>
-  <button id="btn1">Click Me</button>
-  <button id="btn2">Reset</button>
-
-  <p id="text">Vanakkam!</p>
-  <p id="counter">Click count: 0</p>
-</div>
-  <div class="container">
-    <h1>Task Manager</h1>
-
-    <div class="input-box">
-      <input type="text" id="taskInput" placeholder="Enter your task">
-      <button id="addBtn">Add</button>
+    <div class="container">
+        <h1>Counter App</h1>
+        <span id="value">0</span>
+        <div class="button-container">
+            <button class="btn decrease" id="btn1">Decrease</button>
+            <button class="btn reset" id="btn2">Reset</button>
+            <button class="btn increase" id="btn3">Increase</button>
+        </div>
     </div>
-
-    <ul id="taskList"></ul>
-  </div>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
-</html> 
+</html>
